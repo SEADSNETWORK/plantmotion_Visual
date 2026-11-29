@@ -105,6 +105,10 @@
 
 > Written by Claude when a session closes: what was done, what is open, the next step. Newest first.
 
+#### Handoff 2026-11-29 17:16
+
+SEADS on the subcms kit (repo subtiv/seads-network, kit subcms 76ba71f+): all content imported from the Sanity backup (no member e-mails), home/projects/research/education/overview/info/legal + project/hyperproject/member layouts. Audit vs the frozen copy (seads.network itself is down: Sanity bandwidth quota, 402) in ~/repositories/tools/subcms/audit/seads-kit3: projects 0.8%, legal 0%, member maggie 1.3%; home/info differ by random order. Open: sup size on /overview (normalize: 75%, line-height 0), menu panel without Login row, /covid19-tech (KB browser) not built, project pages at 900px to re-check, e-mail buttons (ask Pieter), 17 images lost and 384 only at 400px (CDN quota). Not deployed. Preview: npx astro preview in the repo.
+
 #### Handoff 2026-10-18 10:15
 
 #### Session 2026-10-18 (status review only)
