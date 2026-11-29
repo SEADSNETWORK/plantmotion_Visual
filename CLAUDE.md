@@ -27,6 +27,7 @@
 - GitHub (main): https://github.com/subtiv/seadsweb
 - GitHub (supportive): https://github.com/SEADSNETWORK/simpleServerOscProcessing
 - GitHub (supportive): https://github.com/SEADSNETWORK/plantmotion_Visual
+- GitHub (supportive): https://github.com/subtiv/seads-network
 - Tasks: Nextcloud list "SEADS" (own)
 - Drive (main): seads https://drive.google.com/drive/folders/0B5AR7SRfVnyydW1YSV9vdlFwVlU
 - Drive (shared, owned by diego@seads.network): 0B1rdePpcNyzXfmxsOU4weTFTRFJIcVMwdmEzdnYyWGJKTnVsdDM5YjVDWk1IdTI4NnoteVE https://drive.google.com/drive/folders/0B1rdePpcNyzXfmxsOU4weTFTRFJIcVMwdmEzdnYyWGJKTnVsdDM5YjVDWk1IdTI4NnoteVE
@@ -73,6 +74,7 @@
 - GitHub (main): https://github.com/subtiv/seadsweb
 - GitHub (supportive): https://github.com/SEADSNETWORK/simpleServerOscProcessing
 - GitHub (supportive): https://github.com/SEADSNETWORK/plantmotion_Visual
+- GitHub (supportive): https://github.com/subtiv/seads-network
 - Tasks: Nextcloud list "SEADS" (own)
 - Drive (main): seads https://drive.google.com/drive/folders/0B5AR7SRfVnyydW1YSV9vdlFwVlU
 - Drive (shared, owned by diego@seads.network): 0B1rdePpcNyzXfmxsOU4weTFTRFJIcVMwdmEzdnYyWGJKTnVsdDM5YjVDWk1IdTI4NnoteVE https://drive.google.com/drive/folders/0B1rdePpcNyzXfmxsOU4weTFTRFJIcVMwdmEzdnYyWGJKTnVsdDM5YjVDWk1IdTI4NnoteVE
