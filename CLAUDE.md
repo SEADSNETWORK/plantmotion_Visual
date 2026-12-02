@@ -119,6 +119,41 @@
 
 > Written by Claude when a session closes: what was done, what is open, the next step. Newest first.
 
+#### Handoff 2026-12-02 17:34
+
+#### 2026-12-02 17:35: the live site is built from the locked designs (not deployed, not committed)
+
+**Done (seads-network repo):**
+- `astro.config.mjs`: `subcms({ pages: false })`. The site keeps its own pages; the kit still writes robots/sitemap/llms and the editor still edits `content/`.
+- `src/seads/data.mjs`: builds D from `content/`, with the same shape as the design workspace. Differences: all project images (no cap of 8); web sizes from public/assets/m (`subcms media`), up to 1920; publications from the research page's Zotero list, cached in .cache/zotero.json (git-ignored).
+- `src/seads/designs/`: copies of the locked designs (06 home, 08 people, 09 projects, 10 person, 13 project, 14 series, 15 events, 16 about), plus legal.mjs (cookie policy from the CMS legal page) and notfound.mjs.
+  - **From now on the site copy is the source of truth.** The workspace in explore/ stays a playground.
+  - Live routes are set in the site copy of `_blocks.mjs` (PAGES).
+- `src/seads/tools/lib.mjs`: esc / img / ratio / page(). The head gets canonical, og:* and the favicon.
+- `src/pages/[...path].js`: one static endpoint renders every route as <path>/index.html. Routes:
+  - /, /people/, /projects/, /events/, /about/, /legal/, 404.html
+  - /person/<slug>/, /project/<slug>/, /series/<slug>/
+  - redirect pages for the old addresses: /research/ /education/ /art/ → /projects/#…; /overview/ → /projects/; /info/ → /about/; /calendar/ → /events/; /hyperproject/<slug>/ → /series/; /member/<slug>/ → /person/.
+- `content/subcms.json`: hyperproject route → /series/{slug}/, member route → /person/{slug}/, plus site.findable.pages (the six fixed pages).
+- `src/seads/postbuild.mjs` (in `npm run build`): sitemap.xml and llms.txt keep only real built pages. Hidden members, the hidden project and the redirects are dropped: 352 of 385 kept.
+- Circular + emblem moved to `public/seads/` (tracked; public/assets/ is git-ignored).
+- **Site-wide, in the workspace too:** MENU is a real button that opens a menu panel (needed on phones). The footer has real links (socials, mailto, about, /legal/). The dead newsletter box is gone from the footer and from the home page. About is in the nav.
+- About: Coordination now has a DRAFT text (const COORD in 16-about.mjs) for Pieter to confirm.
+- **Checked:**
+  - `npm run build`: 628 pages.
+  - Local preview (`npx astro preview --port 4635`): every page fits 390px, 681 internal links have 0 broken, the menu works, no console errors.
+
+**Waiting on Pieter:**
+- SEADS's official non-profit details (legal name, form, enterprise number, registered office) for the About page and footer. They are not in the content or in his mail.
+- Approval to commit (seads-network: src/, public/seads/, astro.config, package.json, content/subcms.json, .gitignore). Leave the other session's content/member + content/media changes out.
+- Approval to deploy to seads.pietersteyaert.net (`npm run publish`), then the DNS.
+- Open questions:
+  - Home archive line "76 projects, 268 people, 99 events, 25 publications": does it fall under no-counts?
+  - Home block "Calendar" vs "Events"?
+  - The locked person page shows "Projects / Publications" counts.
+
+**Next:** image refetch (milestone steps 8f05uo / eio7d3), the new CMS fields (project.video; event.kind/country/project; member.joined/links), deploy for review.
+
 #### Handoff 2026-12-02 17:18
 
 #### 2026-12-02 (second session, continued): all pages designed; locked; housekeeping done
