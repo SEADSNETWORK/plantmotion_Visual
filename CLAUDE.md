@@ -22,7 +22,7 @@
 | 2026-10-31 | Mission / Vision statement rework (see Diego's WhatsApp) (task) |  |
 | 2026-10-31 | Rework the website (task) |  |
 | — | ↳ 25 style proposals for the new site (explore/designs-2026-12, board on the card) → Pieter chooses a direction (with Claude) |  |
-| — | ↳ Back up Sanity data + assets and the website code to the NAS before the move (projects/art/seads/website-backup) (with Claude) |  |
+| — | ↳ Back up Sanity data + assets and the website code to the NAS before the move (backups/websites/seads.network/2026-12-02-pre-subcloud) (with Claude) | yes |
 | — | ↳ Build /covid19-tech (KB browser) on the kit (with Claude) |  |
 | — | ↳ Deploy the kit build to seads.pietersteyaert.net for review, then move the seads.network DNS (with Claude) |  |
 | — | ↳ Fix the open audit items: sup size on /overview, Login row in the menu panel, project pages at 900px (with Claude) |  |
@@ -75,7 +75,7 @@
 | 2026-10-31 | Mission / Vision statement rework (see Diego's WhatsApp) (task) |  |
 | 2026-10-31 | Rework the website (task) |  |
 | — | ↳ 25 style proposals for the new site (explore/designs-2026-12, board on the card) → Pieter chooses a direction (with Claude) |  |
-| — | ↳ Back up Sanity data + assets and the website code to the NAS before the move (projects/art/seads/website-backup) (with Claude) |  |
+| — | ↳ Back up Sanity data + assets and the website code to the NAS before the move (backups/websites/seads.network/2026-12-02-pre-subcloud) (with Claude) | yes |
 | — | ↳ Build /covid19-tech (KB browser) on the kit (with Claude) |  |
 | — | ↳ Deploy the kit build to seads.pietersteyaert.net for review, then move the seads.network DNS (with Claude) |  |
 | — | ↳ Fix the open audit items: sup size on /overview, Login row in the menu panel, project pages at 900px (with Claude) |  |
@@ -151,6 +151,7 @@ SEADS on the subcms kit (repo subtiv/seads-network, kit subcms 76ba71f+): all co
 |---|---|---|
 | 2026-12-02 | The website rework is built on the subcms kit in subtiv/seads-network (Astro, content in the repo). The React + Sanity app in seadsweb becomes legacy. | Sanity's bandwidth quota (402) took seads.network down. Static content in the repo removes that dependency. Direction taken in the 2026-11-29 session. |
 | 2026-12-02 | seads.network moves to the subcms kit + subcloud. A full backup of Sanity (dataset export, all assets at original size, earlier mirror, frozen site) and of the website code goes to the NAS first, so we can revert. | Pieter, 2026-12-02: "make sure that all data from sanity and the code is backed up on the NAS so we can revert back if something goes wrong". |
+| 2026-12-02 | Website backups live in one place on the NAS: /volume1/Library/backups/websites/<domain>/<date-label>/. SEADS: backups/websites/seads.network/2026-12-02-pre-subcloud (Sanity export + 1,262 assets at original size, earlier mirror, frozen site, git bundles + worktrees of seadsweb, seads-network, simpleServerOscProcessing, plantmotion_Visual; 1.9 GB, SHA256SUMS verified on the NAS). | Pieter: all website backups at the same place, not under projects. backups/subcloud (live restic repo) stays where it is. |
 
 ### claude/people.md
 
