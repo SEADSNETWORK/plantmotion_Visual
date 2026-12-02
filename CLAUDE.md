@@ -21,6 +21,10 @@
 | 2026-10-31 | Implement Selani's ideas (task) |  |
 | 2026-10-31 | Mission / Vision statement rework (see Diego's WhatsApp) (task) |  |
 | 2026-10-31 | Rework the website (task) |  |
+| — | ↳ Build /covid19-tech (KB browser) on the kit (with Claude) |  |
+| — | ↳ Deploy the kit build to seads.pietersteyaert.net for review, then move the seads.network DNS (with Claude) |  |
+| — | ↳ Fix the open audit items: sup size on /overview, Login row in the menu panel, project pages at 900px (with Claude) |  |
+| — | ↳ Re-fetch the 17 lost images and 384 full-size images from Sanity (CDN works again since the quota reset) (with Claude) |  |
 
 ### Resources
 
@@ -68,6 +72,10 @@
 | 2026-10-31 | Implement Selani's ideas (task) |  |
 | 2026-10-31 | Mission / Vision statement rework (see Diego's WhatsApp) (task) |  |
 | 2026-10-31 | Rework the website (task) |  |
+| — | ↳ Build /covid19-tech (KB browser) on the kit (with Claude) |  |
+| — | ↳ Deploy the kit build to seads.pietersteyaert.net for review, then move the seads.network DNS (with Claude) |  |
+| — | ↳ Fix the open audit items: sup size on /overview, Login row in the menu panel, project pages at 900px (with Claude) |  |
+| — | ↳ Re-fetch the 17 lost images and 384 full-size images from Sanity (CDN works again since the quota reset) (with Claude) |  |
 
 ##### Resources
 
@@ -137,6 +145,7 @@ SEADS on the subcms kit (repo subtiv/seads-network, kit subcms 76ba71f+): all co
 
 | Date | Decision | Why |
 |---|---|---|
+| 2026-12-02 | The website rework is built on the subcms kit in subtiv/seads-network (Astro, content in the repo). The React + Sanity app in seadsweb becomes legacy. | Sanity's bandwidth quota (402) took seads.network down. Static content in the repo removes that dependency. Direction taken in the 2026-11-29 session. |
 
 ### claude/people.md
 
