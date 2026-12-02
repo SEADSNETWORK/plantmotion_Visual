@@ -23,7 +23,7 @@
 | 2026-10-31 | Rework the website (task) |  |
 | — | ↳ Back up Sanity data + assets and the website code to the NAS before the move (backups/websites/seads.network/2026-12-02-pre-subcloud) (with Claude) | yes |
 | — | ↳ Build /covid19-tech (KB browser) on the kit (with Claude) |  |
-| — | ↳ Content fixes found while making the styles: Biomodd [BRG13] begin/end swapped, 2 education projects still "to be filled in", 11 credited people without a member record, member "unknown unknown", home text says "since 2009 / 40+ art projects" (data: 2007 / 56) |  |
+| — | ↳ Content fixes in the data: BRG13 begin/end swapped; 2 education projects "to be filled in"; 11 credited people without a member record; "unknown unknown"; home text "since 2009 / 40+" vs data 2007 / 56; Seeker [LV6] dated 2023 but text says Arenberg 2018; bios cut mid-word (Angelo Vermeulen, Amy Holt); ABD14 "SEADs teamThat"; double spaces in member names; a duplicate publication (Preenacting…); events have no country field |  |
 | — | ↳ Deploy the kit build to seads.pietersteyaert.net for review, then move the seads.network DNS (with Claude) |  |
 | — | ↳ Fix the open audit items: sup size on /overview, Login row in the menu panel, project pages at 900px (with Claude) |  |
 | — | ↳ Re-fetch the 17 lost images and 384 full-size images from Sanity (CDN works again since the quota reset) (with Claude) |  |
@@ -77,7 +77,7 @@
 | 2026-10-31 | Rework the website (task) |  |
 | — | ↳ Back up Sanity data + assets and the website code to the NAS before the move (backups/websites/seads.network/2026-12-02-pre-subcloud) (with Claude) | yes |
 | — | ↳ Build /covid19-tech (KB browser) on the kit (with Claude) |  |
-| — | ↳ Content fixes found while making the styles: Biomodd [BRG13] begin/end swapped, 2 education projects still "to be filled in", 11 credited people without a member record, member "unknown unknown", home text says "since 2009 / 40+ art projects" (data: 2007 / 56) |  |
+| — | ↳ Content fixes in the data: BRG13 begin/end swapped; 2 education projects "to be filled in"; 11 credited people without a member record; "unknown unknown"; home text "since 2009 / 40+" vs data 2007 / 56; Seeker [LV6] dated 2023 but text says Arenberg 2018; bios cut mid-word (Angelo Vermeulen, Amy Holt); ABD14 "SEADs teamThat"; double spaces in member names; a duplicate publication (Preenacting…); events have no country field |  |
 | — | ↳ Deploy the kit build to seads.pietersteyaert.net for review, then move the seads.network DNS (with Claude) |  |
 | — | ↳ Fix the open audit items: sup size on /overview, Login row in the menu panel, project pages at 900px (with Claude) |  |
 | — | ↳ Re-fetch the 17 lost images and 384 full-size images from Sanity (CDN works again since the quota reset) (with Claude) |  |
