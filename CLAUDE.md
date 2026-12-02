@@ -119,6 +119,71 @@
 
 > Written by Claude when a session closes: what was done, what is open, the next step. Newest first.
 
+#### Handoff 2026-12-02 16:28
+
+#### 2026-12-02: page-by-page redesign of seads.network (design workspace)
+
+**Where:** `~/repositories/art/seads/seads-network/explore/designs-2026-12-home/`
+- Served on http://127.0.0.1:4634. Start it with `node tools/serve.mjs` if it isn't running.
+- Build: `node tools/data.mjs && node tools/pubs.mjs && node tools/build.mjs`. Always run pubs.mjs after data.mjs, otherwise D.pubs disappears.
+- Screenshots: `node tools/shots.mjs NN`.
+- Designs are `designs/NN-slug.mjs`, exporting `meta`, `render(D, lib)` and optionally `pages()`. Rejected versions are in `designs/rejected/`.
+
+**Process Pieter wants:**
+- One page or component at a time, with options and feedback until it's locked.
+- **Build on what he already approved in earlier rounds, never invent new layouts.**
+  - Round-2 feedback: `explore/designs-2026-12-swiss/feedback.json`.
+  - Round 3: `explore/designs-2026-12-r3`.
+  - Home round: `designs-2026-12-home/feedback.json`.
+- Principles: "nothing more nothing less", no cringe labels, archival (easy to retrieve, convey what SEADS was), modular and good on 4K. Accent blue #0030ff.
+- **It's an art site: show the photos ON the page.** No carousels, no stage/slideshow, no hidden "+N".
+
+**Locked:**
+- 06 home (columns + archive).
+- 08 people. Names under round avatars are centred and top-aligned.
+- 09 projects with subviews.
+- 10 person page. "Worked with" shows the top 12, then "See all N".
+
+**Project page: NOT locked. This is where we stopped.**
+- Rejected, all kept in `designs/rejected/`:
+  - v1: module grid.
+  - v2: sideways scroll strip ("images need to be scrolled?").
+  - v3: huge lead image + justified rows ("even worse").
+  - v4: Alpine band + thumbs. The header with the lead text hanging right was disliked.
+  - v5 (current `11-project.mjs`): title-only header, text left, masonry right. Rejected as "not artistic, too long, breaks with many images".
+  - First set of 10 options: stage, spread, index, dark room and so on. "All terrible, I don't want carousels." Saved as `rejected/12-project-options-carousels.mjs`.
+- What Pieter did ask for:
+  - Just the header: kicker + title, no hanging lead.
+  - The images on the page next to or with the text, presented artistically.
+  - Not endlessly long when a project has many images.
+  - Round 2's 19 Alpine was "the style I can get behind for a project view".
+- **Current: `designs/12-project-options.mjs`.** 10 options with every image on the page, compared two at a time at http://127.0.0.1:4634/pj/?pair=1 (project switcher at the top).
+  - The options: 1 Essay, 2 Quilt, 3 Margins, 4 Salon wall, 5 Masonry, 6 Plate grid, 7 Image wall, 8 Triptych, 9 Collage, 10 Newspaper.
+  - Test projects: biosignals (24 images), exomoon (18 + programme), engines-of-eternity (8), mms194 (1).
+  - Pieter has NOT yet reacted to these. **Next step: show him pair 1 vs 2 and continue picking.**
+  - Pieter's view on the AI so far: frustrated by random attempts. Ask what he likes about Alpine, or have him point at references, rather than generating more blind options.
+- `11-project.mjs` renders all 76 projects at /project/<slug>/, and every project thumbnail on the site links there.
+  - It has useful parsing: the daily guest programme in a text becomes a table (date/time, guest, talk + abstract, field).
+  - Related work puts EoE family titles first (accent-insensitive matching).
+
+**Data/content changes (uncommitted, in seads-network/content):**
+- Pieter's new portrait: media `88a1d262d0a32a69`, set as avatar on member iaksFsWJdYpftF645bJgwG. Web sizes come from `npx subcms media`.
+- Angelo's website (earlier).
+- data.mjs now has `bioHtml` (member bios with paragraphs and links), `text`/`credits`/`extra` for projects, and md() handles blockquotes, lists and `<u>`.
+
+**Content issues noticed:**
+- EoE: the team and funding text sits in description and should move to the credits field.
+- EXOMOON: 8 images are only 400px wide. Refetch the originals from the Sanity backup on the NAS (milestone eio7d3).
+
+**Still open after the project page:**
+- Series page (Biomodd/Seeker links still go to #).
+- Events page.
+- About page.
+- Then port everything into the Astro kit with the new CMS fields, image refetch, deploy/DNS.
+- Questions to Pieter: past-tense intro? Rename Calendar to Events? MORE/ORDER lists? Move backups/illias + planner on the NAS?
+
+**Memory written:** build-on-approved-designs.
+
 #### Handoff 2026-11-29 17:16
 
 SEADS on the subcms kit (repo subtiv/seads-network, kit subcms 76ba71f+): all content imported from the Sanity backup (no member e-mails), home/projects/research/education/overview/info/legal + project/hyperproject/member layouts. Audit vs the frozen copy (seads.network itself is down: Sanity bandwidth quota, 402) in ~/repositories/tools/subcms/audit/seads-kit3: projects 0.8%, legal 0%, member maggie 1.3%; home/info differ by random order. Open: sup size on /overview (normalize: 75%, line-height 0), menu panel without Login row, /covid19-tech (KB browser) not built, project pages at 900px to re-check, e-mail buttons (ask Pieter), 17 images lost and 384 only at 400px (CDN quota). Not deployed. Preview: npx astro preview in the repo.
