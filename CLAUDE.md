@@ -21,13 +21,13 @@
 | 2026-10-31 | Implement Selani's ideas (task) |  |
 | 2026-10-31 | Mission / Vision statement rework (see Diego's WhatsApp) (task) |  |
 | 2026-10-31 | Rework the website (task) |  |
-| — | ↳ 25 style proposals for the new site (explore/designs-2026-12, board on the card) → Pieter chooses a direction (with Claude) |  |
 | — | ↳ Back up Sanity data + assets and the website code to the NAS before the move (backups/websites/seads.network/2026-12-02-pre-subcloud) (with Claude) | yes |
 | — | ↳ Build /covid19-tech (KB browser) on the kit (with Claude) |  |
 | — | ↳ Content fixes found while making the styles: Biomodd [BRG13] begin/end swapped, 2 education projects still "to be filled in", 11 credited people without a member record, member "unknown unknown", home text says "since 2009 / 40+ art projects" (data: 2007 / 56) |  |
 | — | ↳ Deploy the kit build to seads.pietersteyaert.net for review, then move the seads.network DNS (with Claude) |  |
 | — | ↳ Fix the open audit items: sup size on /overview, Login row in the menu panel, project pages at 900px (with Claude) |  |
 | — | ↳ Re-fetch the 17 lost images and 384 full-size images from Sanity (CDN works again since the quota reset) (with Claude) |  |
+| — | ↳ Style proposals → Pieter chooses a direction. Round 1 (25, explore/designs-2026-12) rejected 2026-12-02 as "all over the place". Round 2: 35 styles in seads.network's own style, more Swiss (explore/designs-2026-12-swiss, :4632, board seads-network-swiss-references = Pinterest refs) (with Claude) |  |
 
 ### Resources
 
@@ -75,13 +75,13 @@
 | 2026-10-31 | Implement Selani's ideas (task) |  |
 | 2026-10-31 | Mission / Vision statement rework (see Diego's WhatsApp) (task) |  |
 | 2026-10-31 | Rework the website (task) |  |
-| — | ↳ 25 style proposals for the new site (explore/designs-2026-12, board on the card) → Pieter chooses a direction (with Claude) |  |
 | — | ↳ Back up Sanity data + assets and the website code to the NAS before the move (backups/websites/seads.network/2026-12-02-pre-subcloud) (with Claude) | yes |
 | — | ↳ Build /covid19-tech (KB browser) on the kit (with Claude) |  |
 | — | ↳ Content fixes found while making the styles: Biomodd [BRG13] begin/end swapped, 2 education projects still "to be filled in", 11 credited people without a member record, member "unknown unknown", home text says "since 2009 / 40+ art projects" (data: 2007 / 56) |  |
 | — | ↳ Deploy the kit build to seads.pietersteyaert.net for review, then move the seads.network DNS (with Claude) |  |
 | — | ↳ Fix the open audit items: sup size on /overview, Login row in the menu panel, project pages at 900px (with Claude) |  |
 | — | ↳ Re-fetch the 17 lost images and 384 full-size images from Sanity (CDN works again since the quota reset) (with Claude) |  |
+| — | ↳ Style proposals → Pieter chooses a direction. Round 1 (25, explore/designs-2026-12) rejected 2026-12-02 as "all over the place". Round 2: 35 styles in seads.network's own style, more Swiss (explore/designs-2026-12-swiss, :4632, board seads-network-swiss-references = Pinterest refs) (with Claude) |  |
 
 ##### Resources
 
@@ -155,6 +155,7 @@ SEADS on the subcms kit (repo subtiv/seads-network, kit subcms 76ba71f+): all co
 | 2026-12-02 | seads.network moves to the subcms kit + subcloud. A full backup of Sanity (dataset export, all assets at original size, earlier mirror, frozen site) and of the website code goes to the NAS first, so we can revert. | Pieter, 2026-12-02: "make sure that all data from sanity and the code is backed up on the NAS so we can revert back if something goes wrong". |
 | 2026-12-02 | Website backups live in one place on the NAS: /volume1/Library/backups/websites/<domain>/<date-label>/. SEADS: backups/websites/seads.network/2026-12-02-pre-subcloud (Sanity export + 1,262 assets at original size, earlier mirror, frozen site, git bundles + worktrees of seadsweb, seads-network, simpleServerOscProcessing, plantmotion_Visual; 1.9 GB, SHA256SUMS verified on the NAS). | Pieter: all website backups at the same place, not under projects. backups/subcloud (live restic repo) stays where it is. |
 | 2026-12-02 | Moved backups/sanity/* (31 site exports, 30 Nov) to backups/websites/<id>-<name>/2026-11-30-sanity/ and the 2020 SEADS exports to backups/websites/seads.network/2020-sanity/. Folders keep their Sanity id-name, since not every export maps to a domain. | Pieter wants all website backups in one place. Same volume, so a plain mv: 33 files and 5,192,503,205 bytes before and after. |
+| 2026-12-02 | Round 2 of the style proposals keeps seads.network's identity: Circular only; black/white with red as the one accent; the MENU bar, framed buttons, emblem, round portraits and superscript editions. The styles vary only layout, grid, scale and rhythm, made more Swiss after the Pinterest board seadsnetwork. | Pieter rejected round 1 (25 styles with different typefaces and palettes) as "all over the place". He wants the SEADS style improved, not replaced. |
 
 ### claude/people.md
 
