@@ -119,6 +119,30 @@
 
 > Written by Claude when a session closes: what was done, what is open, the next step. Newest first.
 
+#### Handoff 2026-12-02 16:51
+
+#### 2026-12-02 (second session): project page kept, Swiss layout
+
+**Done:** a new project page, `explore/designs-2026-12-home/designs/13-project-grid.mjs` ("Project · Swiss", v3). Pieter: "that's more like it, keep it for now." It is kept but not formally locked.
+- Rendered for all 76 projects at http://127.0.0.1:4634/p13/<slug>/. The overview page shows bioSignals.
+- Layout:
+  - Header: kicker + title, then the header image (the cover), full width, height capped.
+  - 12 columns. Left 8: the Video module (first video) and the About module (whole text; texts over ~2400 characters go into two columns under the opening paragraph). Right 4: Project facts, SEADS members, Shown at, Links, Publications, Credits.
+  - Then full-width modules: Images (all of them in one module, uncropped, column grid, bottoms aligned, numbered, lightbox), More video, Programme table, Related.
+  - 4K: the right-hand modules go two side by side. Tablet: one column. Phone: one column, ordered header image, video, facts, text.
+- Videos have no CMS field. They are YouTube/Vimeo links in `resources`, so `video()` parses them and removes them from Links. A proper `video` field would be cleaner in the kit.
+- The page cleans up the text when it renders: bare `####` paragraphs and a nested-bracket md link (bioSignals). The real fix belongs in data.mjs md().
+
+**Decisions / feedback:**
+- "Modular" = Swiss: one module per content type, each with a fixed place in the grid; the modules reflow as whole units. Never masonry, never images interleaved with text. Saved as memory swiss-modules-not-mixed.
+- Rejected: v1 (even 4:3 image grid under a wide text band) and v2 (dense masonry mixing text sections, images and side blocks). Both are in `designs/rejected/13-project-grid-v1.mjs` and `13-project-grid-v2-masonry.mjs`.
+- 11-project.mjs and 12-project-options.mjs were left untouched. They are superseded by 13.
+
+**Open:**
+- The shared site bar (`.bar-n`) and footer overflow on phones on every page, the locked ones included. 13 patches this locally (nav hidden below 700px, footer in 2 columns). The fix belongs in `_site.mjs`.
+- Every project thumbnail on the site still links to /project/<slug>/ (the 11 version). Switch `hrefP` once 13 is locked.
+- Next pages, as before: Series, Events, About. Then the port to the Astro kit.
+
 #### Handoff 2026-12-02 16:28
 
 #### 2026-12-02: page-by-page redesign of seads.network (design workspace)
