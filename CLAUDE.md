@@ -119,6 +119,56 @@
 
 > Written by Claude when a session closes: what was done, what is open, the next step. Newest first.
 
+#### Handoff 2026-12-02 17:18
+
+#### 2026-12-02 (second session, continued): all pages designed; locked; housekeeping done
+
+**Where:** `explore/designs-2026-12-home/` (served at http://127.0.0.1:4634 by `node tools/serve.mjs`). Rebuild with `node tools/build.mjs`.
+
+**Locked pages (meta titles say "(locked)"):**
+- **13 Project · Swiss**, rendered at /project/<slug>/ for all 76 projects:
+  - Header: kicker + title, then the header image.
+  - 12 columns: left 8 = the first video (if any) and the text (two columns when long); right 4 = facts (kind, when, series, partners), SEADS members, Shown at, Links, Publications, Credits.
+  - Then full-width modules: every image in one module (uncropped, column grid, bottoms aligned, numbered, lightbox), more video, programme table, related.
+- **14 Series**, rendered at /series/biomodd/ and /series/seeker/:
+  - Header + series image; About | facts (kind, years, editions only).
+  - Editions module: an index strip of header images, then accordion rows (image, code with superscript, years, short text, people; + opens the edition's images and a project-page link).
+  - Then all contributing SEADS members as faces, Shown at, Publications, other series.
+- **15 Events:** page head + controls (List / Places, kind filter, search).
+  - List = one module per year: date, kind, event ↗, place, project thumbnail.
+  - Places = one module per country, flowing in columns.
+  - No map for now: it needs `event.country`. Kind, place and project are parsed from the titles.
+- Also locked from before: 06 home, 08 people, 09 projects, 10 person.
+
+**New, not yet reviewed by Pieter:** **16 About.**
+- Header + the largest home image.
+- The collective text (CMS home texts) | In short (name, years, form, follow).
+- Coordination (faces), Collective and Network (CMS info texts) side by side, each linking to People.
+- Biomodd and Seeker cards; contact.
+- The text is to be replaced by the mission/vision rework (Diego).
+
+**Decisions (2 Dec):**
+- "Modular" = Swiss: one module per content type, each with a fixed place on the grid, never mixed or masonry. Memory: swiss-modules-not-mixed.
+- No graphs (editions per year etc.) and no people / images / shown counts. Memory: no-stats-graphs.
+- No Timeline in the nav; it is the Timeline view of Projects. NAV in `_site.mjs`.
+
+**Housekeeping done:**
+- Phone fix in the shared `SITE_CSS`: nav folds into MENU, footer goes two across. Plus local phone fixes on 08 people (long names wrap) and 10 person (portrait above text).
+- Checked: every page has no horizontal overflow at 390px, and 562 internal links have 0 broken.
+- Links: added `hrefS(h)`, the series page link. It is used by the home archive "By series", the series bundles on 09 projects and on 10 person. `hrefP` → /project/<slug>/ (now 13). Events → /15-events/.
+- Retired the superseded project designs: `designs/rejected/11-project-v5-text-masonry.mjs`, `rejected/12-project-options-allimages.mjs`, `13-project-grid-v1.mjs`, `13-project-grid-v2-masonry.mjs`.
+- Nothing committed (explore/ is untracked in seads-network).
+
+**Open questions for Pieter:**
+- The locked person page still shows "Projects 30 · Publications 12" in its fact row. Does that fall under no-counts?
+- "Shown at" modules on project and series pages: keep?
+- The About text: past tense for the archive? Wait for the mission/vision rework?
+
+**Next:**
+- Pieter reviews About.
+- Then the port to the Astro kit, with the new CMS fields: project.video; event.kind / event.country / event.project; member.joined / member.links; the projects page order/more; research.also.
+- Then the image refetch (milestone eio7d3 / 8f05uo), deploy to seads.pietersteyaert.net for review, then the DNS.
+
 #### Handoff 2026-12-02 16:51
 
 #### 2026-12-02 (second session): project page kept, Swiss layout
