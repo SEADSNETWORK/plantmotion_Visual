@@ -23,11 +23,11 @@
 | 2026-10-31 | Rework the website (task) |  |
 | — | ↳ Back up Sanity data + assets and the website code to the NAS before the move (backups/websites/seads.network/2026-12-02-pre-subcloud) (with Claude) | yes |
 | — | ↳ Build /covid19-tech (KB browser) on the kit (with Claude) |  |
-| — | ↳ Content fixes in the data: BRG13 begin/end swapped; 2 education projects "to be filled in"; 11 credited people without a member record; "unknown unknown"; home text "since 2009 / 40+" vs data 2007 / 56; Seeker [LV6] dated 2023 but text says Arenberg 2018; bios cut mid-word (Angelo Vermeulen, Amy Holt); ABD14 "SEADs teamThat"; double spaces in member names; a duplicate publication (Preenacting…); events have no country field |  |
+| — | ↳ Content fixes in the data: BRG13 begin/end swapped; 2 education projects "to be filled in"; 11 credited people without a member record (only 59 names credited vs 268 members); "unknown unknown"; home text "since 2009 / 40+" vs data 2007 / 56; Seeker [LV6] dated 2023 but text says Arenberg 2018; bios cut mid-word (Angelo Vermeulen, Amy Holt); ABD14 "SEADs teamThat"; double spaces in member names; a duplicate publication; project dates partly ISO timestamps; add fields event.country + event.project |  |
 | — | ↳ Deploy the kit build to seads.pietersteyaert.net for review, then move the seads.network DNS (with Claude) |  |
 | — | ↳ Fix the open audit items: sup size on /overview, Login row in the menu panel, project pages at 900px (with Claude) |  |
 | — | ↳ Re-fetch the 17 lost images and 384 full-size images from Sanity (CDN works again since the quota reset) (with Claude) |  |
-| — | ↳ Style proposals → Pieter chooses a direction. Round 1 (25, explore/designs-2026-12) rejected 2026-12-02 as "all over the place". Round 2: 35 styles in seads.network's own style, more Swiss (explore/designs-2026-12-swiss, :4632, board seads-network-swiss-references = Pinterest refs) (with Claude) |  |
+| — | ↳ Style proposals → Pieter chooses a direction. Round 1 (25) rejected; round 2 (35, designs-2026-12-swiss) gave the building blocks. Round 3 = one connected site with strata, 12 pages (designs-2026-12-r3, :4633, board "Round 3 · one connected site") → Pieter's feedback (with Claude) |  |
 
 ### Resources
 
@@ -77,11 +77,11 @@
 | 2026-10-31 | Rework the website (task) |  |
 | — | ↳ Back up Sanity data + assets and the website code to the NAS before the move (backups/websites/seads.network/2026-12-02-pre-subcloud) (with Claude) | yes |
 | — | ↳ Build /covid19-tech (KB browser) on the kit (with Claude) |  |
-| — | ↳ Content fixes in the data: BRG13 begin/end swapped; 2 education projects "to be filled in"; 11 credited people without a member record; "unknown unknown"; home text "since 2009 / 40+" vs data 2007 / 56; Seeker [LV6] dated 2023 but text says Arenberg 2018; bios cut mid-word (Angelo Vermeulen, Amy Holt); ABD14 "SEADs teamThat"; double spaces in member names; a duplicate publication (Preenacting…); events have no country field |  |
+| — | ↳ Content fixes in the data: BRG13 begin/end swapped; 2 education projects "to be filled in"; 11 credited people without a member record (only 59 names credited vs 268 members); "unknown unknown"; home text "since 2009 / 40+" vs data 2007 / 56; Seeker [LV6] dated 2023 but text says Arenberg 2018; bios cut mid-word (Angelo Vermeulen, Amy Holt); ABD14 "SEADs teamThat"; double spaces in member names; a duplicate publication; project dates partly ISO timestamps; add fields event.country + event.project |  |
 | — | ↳ Deploy the kit build to seads.pietersteyaert.net for review, then move the seads.network DNS (with Claude) |  |
 | — | ↳ Fix the open audit items: sup size on /overview, Login row in the menu panel, project pages at 900px (with Claude) |  |
 | — | ↳ Re-fetch the 17 lost images and 384 full-size images from Sanity (CDN works again since the quota reset) (with Claude) |  |
-| — | ↳ Style proposals → Pieter chooses a direction. Round 1 (25, explore/designs-2026-12) rejected 2026-12-02 as "all over the place". Round 2: 35 styles in seads.network's own style, more Swiss (explore/designs-2026-12-swiss, :4632, board seads-network-swiss-references = Pinterest refs) (with Claude) |  |
+| — | ↳ Style proposals → Pieter chooses a direction. Round 1 (25) rejected; round 2 (35, designs-2026-12-swiss) gave the building blocks. Round 3 = one connected site with strata, 12 pages (designs-2026-12-r3, :4633, board "Round 3 · one connected site") → Pieter's feedback (with Claude) |  |
 
 ##### Resources
 
