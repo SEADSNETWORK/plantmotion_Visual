@@ -30,7 +30,7 @@
 | — | ↳ Re-fetch the 17 lost images and 384 full-size images (done 3 Dec from the NAS backup's originals: 746 media, only 26 small originals left) (with Claude) | yes |
 | — | ↳ Review build live on seads.pietersteyaert.net (3 Dec) → feedback round → move the seads.network DNS (with Claude) |  |
 | — | ↳ Style proposals → Pieter chooses a direction. Round 1 (25) rejected; round 2 (35, designs-2026-12-swiss) gave the building blocks. Round 3 = one connected site with strata, 12 pages (designs-2026-12-r3, :4633, board "Round 3 · one connected site") → Pieter's feedback (with Claude) |  |
-| — | All site texts into the CMS: one CMS page per site page (done 3 Dec, 624/626 pages identical text). Coordination text confirmed; tasks set for Pieter (Technology & platforms), Amy (Community management), Ulrike (Network coordinator); Angelo left empty; Mary open (with Claude) |  |
+| — | All site texts into the CMS: one CMS page per site page (done 3 Dec, 624/626 pages identical text). Coordination text confirmed; tasks: Pieter (Technology & platforms), Amy (Community management), Ulrike (Network coordinator), Angelo empty; Mary moved to the collective (with Claude) | yes |
 
 ### Resources
 
@@ -87,7 +87,7 @@
 | — | ↳ Re-fetch the 17 lost images and 384 full-size images (done 3 Dec from the NAS backup's originals: 746 media, only 26 small originals left) (with Claude) | yes |
 | — | ↳ Review build live on seads.pietersteyaert.net (3 Dec) → feedback round → move the seads.network DNS (with Claude) |  |
 | — | ↳ Style proposals → Pieter chooses a direction. Round 1 (25) rejected; round 2 (35, designs-2026-12-swiss) gave the building blocks. Round 3 = one connected site with strata, 12 pages (designs-2026-12-r3, :4633, board "Round 3 · one connected site") → Pieter's feedback (with Claude) |  |
-| — | All site texts into the CMS: one CMS page per site page (done 3 Dec, 624/626 pages identical text). Coordination text confirmed; tasks set for Pieter (Technology & platforms), Amy (Community management), Ulrike (Network coordinator); Angelo left empty; Mary open (with Claude) |  |
+| — | All site texts into the CMS: one CMS page per site page (done 3 Dec, 624/626 pages identical text). Coordination text confirmed; tasks: Pieter (Technology & platforms), Amy (Community management), Ulrike (Network coordinator), Angelo empty; Mary moved to the collective (with Claude) | yes |
 
 ##### Resources
 
@@ -361,6 +361,7 @@ SEADS on the subcms kit (repo subtiv/seads-network, kit subcms 76ba71f+): all co
 | 2026-12-03 | CMS: one singleton page type per site page (Home, People, Projects, Art, Research, Education, Events, About, Cookie policy), each with only the fields that page shows; the old Sanity 'page' type and its 7 docs are removed. Counts go in CMS texts as {n}/{years}/{from}/{to}/{pubs}. Site-wide: Settings (menu, general e-mail, official details, 404 text). Members get a 'task' field (coordination). Coordination/Collective/Network texts live on the People page and are reused on About. | Pieter (3 Dec): almost all text in the CMS, and per page is the most user-friendly (edit the text where it appears); subcms lists singletons under 'Pages' in the editor. Old block pages would have shown fields that changed nothing. |
 | 2026-12-03 | People page: the intro sentence ("Everyone who worked with SEADS between…") is removed; under the tabs the three role explanations (all three on Everyone, one per role tab); the Coordination tab shows each coordinator's task under their portrait. | Pieter's feedback, 3 Dec. |
 | 2026-12-03 | Coordination text (People page + About) confirmed: "The coordination team keeps SEADS running from day to day: it brings projects and partners together, organises the network meetings, looks after the platforms and represents the non-profit." | Pieter kept the draft, 3 Dec. |
+| 2026-12-03 | Mary Pedicini moves from the coordination team to the collective (member role: collective). Coordination is now Angelo, Amy, Ulrike, Pieter. | Pieter, 3 Dec. |
 
 ### claude/people.md
 
