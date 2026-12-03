@@ -29,6 +29,7 @@
 | — | ↳ Re-fetch the 17 lost images and 384 full-size images (done 3 Dec from the NAS backup's originals: 746 media, only 26 small originals left) (with Claude) | yes |
 | — | ↳ Review build live on seads.pietersteyaert.net (3 Dec) → feedback round → move the seads.network DNS (with Claude) |  |
 | — | ↳ Style proposals → Pieter chooses a direction. Round 1 (25) rejected; round 2 (35, designs-2026-12-swiss) gave the building blocks. Round 3 = one connected site with strata, 12 pages (designs-2026-12-r3, :4633, board "Round 3 · one connected site") → Pieter's feedback (with Claude) |  |
+| — | All site texts into the CMS (from feedback #4/#5): one 'Site texts' place per page, replace hard-coded prose in src/seads/designs and the fragile texts[n] lookups (with Claude) (with Claude) |  |
 
 ### Resources
 
@@ -84,6 +85,7 @@
 | — | ↳ Re-fetch the 17 lost images and 384 full-size images (done 3 Dec from the NAS backup's originals: 746 media, only 26 small originals left) (with Claude) | yes |
 | — | ↳ Review build live on seads.pietersteyaert.net (3 Dec) → feedback round → move the seads.network DNS (with Claude) |  |
 | — | ↳ Style proposals → Pieter chooses a direction. Round 1 (25) rejected; round 2 (35, designs-2026-12-swiss) gave the building blocks. Round 3 = one connected site with strata, 12 pages (designs-2026-12-r3, :4633, board "Round 3 · one connected site") → Pieter's feedback (with Claude) |  |
+| — | All site texts into the CMS (from feedback #4/#5): one 'Site texts' place per page, replace hard-coded prose in src/seads/designs and the fragile texts[n] lookups (with Claude) (with Claude) |  |
 
 ##### Resources
 
