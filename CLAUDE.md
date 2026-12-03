@@ -31,7 +31,7 @@
 | — | ↳ Review build live on seads.pietersteyaert.net (3 Dec) → feedback round → move the seads.network DNS (with Claude) |  |
 | — | ↳ Style proposals → Pieter chooses a direction. Round 1 (25) rejected; round 2 (35, designs-2026-12-swiss) gave the building blocks. Round 3 = one connected site with strata, 12 pages (designs-2026-12-r3, :4633, board "Round 3 · one connected site") → Pieter's feedback (with Claude) |  |
 | — | All site texts into the CMS: one CMS page per site page (done 3 Dec, 624/626 pages identical text). Coordination text confirmed; tasks: Pieter (Technology & platforms), Amy (Community management), Ulrike (Network coordinator), Angelo empty; Mary moved to the collective (with Claude) | yes |
-| — | Responsive fixes from the 3 Dec viewport audit: home + projects phone layout (no breakpoints), filter bars, tap targets, phone image sizes, 4K nav/footer + home right column (with Claude) |  |
+| — | Responsive fixes from the 3 Dec viewport audit (done locally 3 Dec, not yet committed): designs/_responsive.mjs added to every page by page(); srcset + sizes=auto on images; home flow capped at 6 columns. Left: 3200px image size needs a subcms media change (with Claude) |  |
 
 ### Resources
 
@@ -89,7 +89,7 @@
 | — | ↳ Review build live on seads.pietersteyaert.net (3 Dec) → feedback round → move the seads.network DNS (with Claude) |  |
 | — | ↳ Style proposals → Pieter chooses a direction. Round 1 (25) rejected; round 2 (35, designs-2026-12-swiss) gave the building blocks. Round 3 = one connected site with strata, 12 pages (designs-2026-12-r3, :4633, board "Round 3 · one connected site") → Pieter's feedback (with Claude) |  |
 | — | All site texts into the CMS: one CMS page per site page (done 3 Dec, 624/626 pages identical text). Coordination text confirmed; tasks: Pieter (Technology & platforms), Amy (Community management), Ulrike (Network coordinator), Angelo empty; Mary moved to the collective (with Claude) | yes |
-| — | Responsive fixes from the 3 Dec viewport audit: home + projects phone layout (no breakpoints), filter bars, tap targets, phone image sizes, 4K nav/footer + home right column (with Claude) |  |
+| — | Responsive fixes from the 3 Dec viewport audit (done locally 3 Dec, not yet committed): designs/_responsive.mjs added to every page by page(); srcset + sizes=auto on images; home flow capped at 6 columns. Left: 3200px image size needs a subcms media change (with Claude) |  |
 
 ##### Resources
 
