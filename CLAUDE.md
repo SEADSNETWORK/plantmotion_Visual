@@ -30,7 +30,7 @@
 | — | ↳ Re-fetch the 17 lost images and 384 full-size images (done 3 Dec from the NAS backup's originals: 746 media, only 26 small originals left) (with Claude) | yes |
 | — | ↳ Review build live on seads.pietersteyaert.net (3 Dec) → feedback round → move the seads.network DNS (with Claude) |  |
 | — | ↳ Style proposals → Pieter chooses a direction. Round 1 (25) rejected; round 2 (35, designs-2026-12-swiss) gave the building blocks. Round 3 = one connected site with strata, 12 pages (designs-2026-12-r3, :4633, board "Round 3 · one connected site") → Pieter's feedback (with Claude) |  |
-| — | All site texts into the CMS: one CMS page per site page (done 3 Dec, 624/626 pages identical text) → still open: coordinators' tasks (only Pieter's known) + confirm the draft Coordination text (with Claude) |  |
+| — | All site texts into the CMS: one CMS page per site page (done 3 Dec, 624/626 pages identical text). Coordination text confirmed; tasks set for Pieter (Technology & platforms), Amy (Community management), Ulrike (Network coordinator); Angelo left empty; Mary open (with Claude) |  |
 
 ### Resources
 
@@ -87,7 +87,7 @@
 | — | ↳ Re-fetch the 17 lost images and 384 full-size images (done 3 Dec from the NAS backup's originals: 746 media, only 26 small originals left) (with Claude) | yes |
 | — | ↳ Review build live on seads.pietersteyaert.net (3 Dec) → feedback round → move the seads.network DNS (with Claude) |  |
 | — | ↳ Style proposals → Pieter chooses a direction. Round 1 (25) rejected; round 2 (35, designs-2026-12-swiss) gave the building blocks. Round 3 = one connected site with strata, 12 pages (designs-2026-12-r3, :4633, board "Round 3 · one connected site") → Pieter's feedback (with Claude) |  |
-| — | All site texts into the CMS: one CMS page per site page (done 3 Dec, 624/626 pages identical text) → still open: coordinators' tasks (only Pieter's known) + confirm the draft Coordination text (with Claude) |  |
+| — | All site texts into the CMS: one CMS page per site page (done 3 Dec, 624/626 pages identical text). Coordination text confirmed; tasks set for Pieter (Technology & platforms), Amy (Community management), Ulrike (Network coordinator); Angelo left empty; Mary open (with Claude) |  |
 
 ##### Resources
 
