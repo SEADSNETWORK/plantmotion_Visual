@@ -117,7 +117,8 @@
   change the site → `npx feedback resolve <id> "<one line: what you changed, which file>"`. Ask with
   `npx feedback reply <id> "…"` when a note is unclear; don't resolve what you didn't do. Reopened notes come
   back as open with his new comment last in the thread. Notes live in `.feedback/` (git-ignored); never edit them by hand.
-  Note: in dev the pages answer on `/<route>/index.html` (e.g. `/people/index.html`), not `/people/`.
+- Dev URLs: routes are static endpoints written as `<path>/index.html`; `astro.config.mjs` has a dev-only rewrite
+  `/x/` → `/x/index.html` so the site's links work in `astro dev`.
 
 #### Aux files
 
