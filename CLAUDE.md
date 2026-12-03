@@ -134,6 +134,52 @@
 
 > Written by Claude when a session closes: what was done, what is open, the next step. Newest first.
 
+#### Handoff 2026-12-03 14:19
+
+#### 3 Dec 2026: images, CMS fields, hosted editor, responsive pass, feedback round
+
+**Done**
+- Images: re-fetched from the NAS backup originals (746 media, 17 lost images back, only 26 small originals left).
+- Content fixes and new CMS fields (migrate/2026-12-fields.mjs, run once):
+  - project: video
+  - member: joined date, links list (replaces website/instagram/facebook/twitter)
+  - event: kind / city / country / project
+  - settings: projectsOrder / projectsMore / researchAlso (were constants in _kinds.mjs)
+  - Official IVZW details from KBO are in the footer and on About.
+- Hosted editor https://cms.seads.pietersteyaert.net:
+  - Site id `seads`; server clone at /srv/subcms/sites/seads-network.
+  - A read/write deploy key "subcms on subcloud" is on the GitHub repo.
+  - Publish → rsync to seads.pietersteyaert.net, plus a git commit + push.
+  - Image masters live on the server (content/media is not in git).
+  - Google sign-in for pieter, amy, ulrike, angelo, diego @seads.network (editor role, SEADS site only).
+- Responsive pass (commit 5513e0c, live):
+  - Audit at 320/390/430/768/1024/1440/3840.
+  - `src/seads/designs/_responsive.mjs` is added after every design's CSS by `page()` in tools/lib.mjs:
+    - phones: page headers stack, home opening in one column, filter bars tidied, labels ≥12.5px
+    - touch screens: larger hit areas
+    - 4K: bar and footer scale with the text
+  - `page()` adds a srcset with sizes="auto" + lazy loading to images.
+  - Home flow capped at 6 columns.
+- Feedback round:
+  - Doc "SEADS website: feedback round (December 2026)": https://docs.google.com/document/d/1O0CA4LiTocnKP37iWr15QULYLryTA-G8ceeK7Bn0C6c (SEADS › Communication › Website and ICT › SEADS.network; the team can edit through the folder).
+  - Pieter sends the request over WhatsApp to Amy, Ulrike, Angelo and Diego (no email). Proposed deadline: Fri 18 Dec.
+
+**Open**
+- Process the feedback doc after 18 Dec. Its open questions: home counts, Calendar vs Events, person-page counts, Coordination text, 2007 vs 2009 / 40+, Seeker [LV6] date, Post Cyborg Spiritual dates, two missing project texts, 11 credited people without a page, events with "other" / no country.
+- Then move the seads.network DNS (iut9dx).
+- 4K: large images are still a bit soft (2400 px shown at ~3800). Needs a 3200 width in subcms `buildMedia` (DEFAULT_WIDTHS); shared tool, not done.
+- subcms: the editor list-label fix (firstname + lastname instead of ids) is uncommitted on branch `sheet` (editor/app.js, lib/editor/store.js). The server runs subcms b58d3dd.
+- Scratchpad nas-assets (1 GB of originals) can be deleted.
+
+**Things to keep in mind**
+- Two publish paths write to the same review site: the hosted editor (builds from GitHub) and local `npm run publish` (builds from the working copy). The last one wins.
+- Pull before local work, because the editor pushes content commits.
+- After pushing code, run `sudo systemctl start subcms-sync.service` on subcloud (or wait up to 15 min) before anyone publishes from the editor; otherwise the editor deploys the old code.
+- Another session works on the frontend/CMS in the same repo: coordinate before editing the design files.
+
+**Next step**
+Wait for the team's feedback (18 Dec), then work through the doc.
+
 #### Handoff 2026-12-02 17:34
 
 #### 2026-12-02 17:35: the live site is built from the locked designs (not deployed, not committed)
