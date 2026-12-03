@@ -30,7 +30,7 @@
 | — | ↳ Re-fetch the 17 lost images and 384 full-size images (done 3 Dec from the NAS backup's originals: 746 media, only 26 small originals left) (with Claude) | yes |
 | — | ↳ Review build live on seads.pietersteyaert.net (3 Dec) → feedback round → move the seads.network DNS (with Claude) |  |
 | — | ↳ Style proposals → Pieter chooses a direction. Round 1 (25) rejected; round 2 (35, designs-2026-12-swiss) gave the building blocks. Round 3 = one connected site with strata, 12 pages (designs-2026-12-r3, :4633, board "Round 3 · one connected site") → Pieter's feedback (with Claude) |  |
-| — | All site texts into the CMS (from feedback #4/#5): one 'Site texts' place per page, replace hard-coded prose in src/seads/designs and the fragile texts[n] lookups (with Claude) (with Claude) |  |
+| — | All site texts into the CMS: one CMS page per site page (done 3 Dec, 624/626 pages identical text) → still open: coordinators' tasks (only Pieter's known) + confirm the draft Coordination text (with Claude) |  |
 
 ### Resources
 
@@ -87,7 +87,7 @@
 | — | ↳ Re-fetch the 17 lost images and 384 full-size images (done 3 Dec from the NAS backup's originals: 746 media, only 26 small originals left) (with Claude) | yes |
 | — | ↳ Review build live on seads.pietersteyaert.net (3 Dec) → feedback round → move the seads.network DNS (with Claude) |  |
 | — | ↳ Style proposals → Pieter chooses a direction. Round 1 (25) rejected; round 2 (35, designs-2026-12-swiss) gave the building blocks. Round 3 = one connected site with strata, 12 pages (designs-2026-12-r3, :4633, board "Round 3 · one connected site") → Pieter's feedback (with Claude) |  |
-| — | All site texts into the CMS (from feedback #4/#5): one 'Site texts' place per page, replace hard-coded prose in src/seads/designs and the fragile texts[n] lookups (with Claude) (with Claude) |  |
+| — | All site texts into the CMS: one CMS page per site page (done 3 Dec, 624/626 pages identical text) → still open: coordinators' tasks (only Pieter's known) + confirm the draft Coordination text (with Claude) |  |
 
 ##### Resources
 
@@ -358,6 +358,8 @@ SEADS on the subcms kit (repo subtiv/seads-network, kit subcms 76ba71f+): all co
 | 2026-12-03 | New CMS fields: member.links (list of links) replaces website/instagram/facebook/twitter; event.kind/city/country/project are filled from the titles and edited in the CMS from now on; the projects page's order / See more / research-also lists live in settings; project.video is the main video. Pages fall back to the old behaviour when a field is empty. | Listed as the next step (eio7d3): editors can correct things in the CMS instead of in the code or by parsing titles. |
 | 2026-12-03 | Images were restored from the NAS backup's originals (backups/websites/seads.network/2026-12-02-pre-subcloud/sanity/assets), not the Sanity CDN: a re-import in a scratch clone, with the download cache filled from those files. | The importer caches by URL and still held the reduced copies, and the backup has every asset at full resolution, so the CDN quota no longer matters. |
 | 2026-12-03 | seads.network: almost all text on the site comes from the CMS, not hard-coded in src/seads/designs (ledes, group texts, block intros…). Only UI labels and computed counts stay in code. | Pieter, 3 Dec, on feedback notes #4/#5 (Art overview texts were hard-coded in _kinds.mjs). |
+| 2026-12-03 | CMS: one singleton page type per site page (Home, People, Projects, Art, Research, Education, Events, About, Cookie policy), each with only the fields that page shows; the old Sanity 'page' type and its 7 docs are removed. Counts go in CMS texts as {n}/{years}/{from}/{to}/{pubs}. Site-wide: Settings (menu, general e-mail, official details, 404 text). Members get a 'task' field (coordination). Coordination/Collective/Network texts live on the People page and are reused on About. | Pieter (3 Dec): almost all text in the CMS, and per page is the most user-friendly (edit the text where it appears); subcms lists singletons under 'Pages' in the editor. Old block pages would have shown fields that changed nothing. |
+| 2026-12-03 | People page: the intro sentence ("Everyone who worked with SEADS between…") is removed; under the tabs the three role explanations (all three on Everyone, one per role tab); the Coordination tab shows each coordinator's task under their portrait. | Pieter's feedback, 3 Dec. |
 
 ### claude/people.md
 
