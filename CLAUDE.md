@@ -111,7 +111,13 @@
 
 #### Notes for agents
 
-- 
+- **Pieter's feedback on the site (webfront-feedbacker).** In `astro dev` of `seads-network` Pieter places notes
+  on the page (pins, with screenshot). When he says "check feedback" (or similar), work the queue in the
+  `seads-network` folder: `npx feedback list` → `npx feedback show <id>` (read the screenshot PNG it prints) →
+  change the site → `npx feedback resolve <id> "<one line: what you changed, which file>"`. Ask with
+  `npx feedback reply <id> "…"` when a note is unclear; don't resolve what you didn't do. Reopened notes come
+  back as open with his new comment last in the thread. Notes live in `.feedback/` (git-ignored); never edit them by hand.
+  Note: in dev the pages answer on `/<route>/index.html` (e.g. `/people/index.html`), not `/people/`.
 
 #### Aux files
 
